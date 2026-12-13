@@ -211,7 +211,7 @@ small,
   content: "";
   position: absolute;
   inset: 0;
-  background: url(/hero.svg) no-repeat right 4% center;
+  background: url(./hero.svg) no-repeat right 4% center;
   background-size: auto 100%;
   z-index: -1;
 }
