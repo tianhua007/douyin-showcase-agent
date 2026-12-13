@@ -1,0 +1,17 @@
+data/
+*.sqlite*
+*.db
+*.env*
+__pycache__/
+*.py[cod]
+.venv/
+*.log
+*.gif
+*.mp4
+*.webm
+*.csv
+*.jpg
+*.png
+*.zip
+tmp*/
+.DS_Store
